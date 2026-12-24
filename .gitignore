@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.elf
+*.o
+*.map
+Thumbs.db
+~$*

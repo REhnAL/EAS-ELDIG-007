@@ -1,0 +1,38 @@
+{
+    "total_samples": 2000,
+    "training_samples": 1400,
+    "validation_samples": 300,
+    "testing_samples": 300,
+    "training_accuracy": 1.0,
+    "validation_accuracy": 1.0,
+    "testing_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "rule_based_accuracy": 1.0,
+    "training_time_seconds": 2.089258600004541,
+    "iterations": 80,
+    "final_loss": 0.0005086551878868608,
+    "hidden_layers": [
+        32,
+        16
+    ],
+    "features": [
+        "detected",
+        "center_x",
+        "center_y",
+        "area",
+        "circularity",
+        "aspect_ratio",
+        "hue",
+        "saturation",
+        "value"
+    ],
+    "classes": [
+        "DOWN",
+        "UP",
+        "NO_OBJECT",
+        "TRANSITION"
+    ],
+    "evaluation_type": "same-session stratified split"
+}
